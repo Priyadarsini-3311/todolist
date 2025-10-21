@@ -10,17 +10,19 @@ import './App.css'
 
 
 const App = () => {
+  
   return (
     <>
     <Navbar></Navbar>
-
-       <Routes>
-      <Route path='/' element={<Home/>} />
+     <Routes>
+      <Route path='/' element={<Home/>}/>
       <Route path='/dashboard' element={<Dasbhoard/>} />
       <Route path="/income" element={<Income/>}/>
       <Route path='/expense' element={<Expense/>}/>
       <Route path='/todo' element={<Todo/>}/>
-    </Routes>
+    </Routes><br></br>
+    
+    
     </>
   )
 }

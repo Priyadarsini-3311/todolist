@@ -2,6 +2,7 @@ import React from 'react'
 import { NavLink } from 'react-router-dom'
 import { FaHome, FaChartPie, FaArrowDown, FaArrowUp} from 'react-icons/fa'
 import '../Components/design.css'
+import { FaClipboardList } from 'react-icons/fa6'
 
 const Navbar = () => {
   return (
@@ -12,6 +13,7 @@ const Navbar = () => {
         <NavLink to="/dashboard"><FaChartPie /> Dashboard</NavLink>
         <NavLink to="/income"><FaArrowUp /> Income</NavLink>
         <NavLink to="/expense"><FaArrowDown /> Expense</NavLink>
+        <NavLink to="/todo"><FaClipboardList />Todo</NavLink>
       </div>
     </nav>
   )

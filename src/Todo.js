@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import axios from 'axios'
 import './Todo.css'
 import {  FaTrash,  FaEdit } from 'react-icons/fa'
@@ -117,7 +118,7 @@ const deleteRecord = (sno) => {
     console.log('Delete error:', err))
   }
 
-  
+   const navigate = useNavigate()
   return (
     <>
     <center>
@@ -175,6 +176,9 @@ const deleteRecord = (sno) => {
   }
 </tbody>
 </table>
+<div className='back-btn'>
+<button onClick={() => navigate('/')}>Back</button>
+</div>
     </>
   )
 }

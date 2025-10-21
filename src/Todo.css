@@ -107,3 +107,46 @@
 .table button:last-child {
   background-color: #ef4444;
 }
+.back-btn {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.back-btn button {
+  background-color: #4f46e5; /* Indigo shade */
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(79, 70, 229, 0.3);
+}
+
+.back-btn button:hover {
+  background-color: #4338ca; 
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(79, 70, 229, 0.4);
+}
+
+.back-btn button:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 6px rgba(79, 70, 229, 0.3);
+}
+
+@media (min-width: 993px) {
+  .box {
+    width: 50%;
+  }
+
+  table {
+    width: 80%;
+  }
+
+  .back-btn button {
+    font-size: 16px;
+    padding: 10px 25px;
+  }
+}
